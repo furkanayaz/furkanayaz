@@ -1,2 +1,2 @@
 # 💫 About Me
-🇹🇷 A passionate Software Developer from Türkiye
+## There are so many extraordinary repositories hidden inside :)
